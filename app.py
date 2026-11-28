@@ -27,7 +27,6 @@ model, tfidf = load_files()
 
 st.title("📩 SMS Spam Detection")
 st.write("Type or paste an SMS message and the model will tell you if it is **Spam** or **Ham** (not spam).")
-st.caption("Rahila Ali | SP24-BCS-150 | AIC354 Machine Learning Fundamentals")
 
 message = st.text_area("Enter SMS message:", height=150,
                        placeholder="e.g. Congratulations! You won a free prize. Call now!")
